@@ -1,0 +1,6 @@
+.DS_Store
+/carnav
+/carnav.dSYM/
+/main
+/logs/
+/glfw-legacy/
